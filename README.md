@@ -1,16 +1,12 @@
-## Hi there 👋
+# About Me
 
-<!--
-**Tatertots2100/tatertots2100** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+-------
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 I’m currently working on completing my bachelors degree.
+- 🌱 I’m currently learning how to operate github.
+- 👯 I’m looking to collaborate on any and all types of projects.
+- 🤔 I’m looking for help with coding.
+- 💬 Ask me about my various pets.
+- 📫 How to reach me: email.
+- 😄 Pronouns: he/him
+- ⚡ Fun fact: I have a green Mini Cooper.
